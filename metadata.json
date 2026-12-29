@@ -1,0 +1,6 @@
+{
+  "name": "Harvest50",
+  "description": "Offline-first 50 m² stacked box garden planner for high-yield potatoes, onions, and tomatoes in Iran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

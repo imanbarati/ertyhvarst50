@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Harvest50</string>
+    <string name="tagline">50 m² Stacked Box Food System</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_plan">50m² Plan</string>
+    <string name="nav_guide">Crops &amp; Build</string>
+    <string name="nav_tasks">Tasks &amp; Log</string>
+</resources>
