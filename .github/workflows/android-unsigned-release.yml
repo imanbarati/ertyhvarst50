@@ -3,6 +3,8 @@ name: Android unsigned APK release
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -52,6 +54,7 @@ jobs:
           sha256sum "dist/$ASSET" > "dist/$ASSET.sha256"
 
       - name: Create versioned GitHub Release
+        if: github.event_name != 'pull_request'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.apk.outputs.version }}
